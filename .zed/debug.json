@@ -1,0 +1,12 @@
+[
+    {
+        "label": "Run SERP CLI",
+        "adapter": "Delve",
+        "request": "launch",
+        "mode": "debug",
+        // For Delve, the program can be a package name
+        "program": "main.go",
+        "args": ["google", "ai_overview", "chatgpt"],
+        // "buildFlags": [],
+    },
+]
